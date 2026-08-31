@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+face_recognition
+flask
+requests
+numpy
+setuptools>=77.0.3,<80
